@@ -4,6 +4,14 @@
 
 ![Brubaker Box](previewimage.png)
 
+## History
+
+In early 1970s California, Volkswagen Beetle owners could turn their cars into dune buggies by exchanging the steel body for a lightweight fibreglass shell. Curtis Brubaker saw a different possibility in the same chassis. His **Brubaker Box** of 1972 put a small van on the Beetle floorpan, retaining the Volkswagen’s rear-mounted, air-cooled engine.
+
+The shape owed as much to the Californian van scene as it did to sports cars. A steeply raked windscreen met a low roof, a single sliding door on the passenger side served everyone on board, and a lounge seat stretched across the back. Woodgrain bumpers completed the look.
+
+Getting the chassis proved harder than designing the body. Unable to secure bare platforms directly from Volkswagen, Brubaker bought complete Beetles and sold off the unused parts. Only a handful of original Boxes emerged before production stopped. Mike Hansen’s AutoMecca Industries subsequently offered the design to home builders as the Sport Van.
+
 ## Installation
 
 1. [Download 900000072.zip](https://github.com/Infiltrator-Projects/Brubaker-Box/raw/refs/heads/main/production/900000072.zip).
