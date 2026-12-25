@@ -1,0 +1,60 @@
+{
+  "id": "900000072",
+  "repo": "Brubaker-Box",
+  "pack": "Brubaker-Box",
+  "series": 72,
+  "brand": "Box",
+  "mark": "BOX",
+  "title": "Brubaker Box",
+  "note": "Brubaker Box covers 1 configuration with in-game availability spanning 1972–1972. Individual variants retain their own years, power, speed, weight and capacity.",
+  "description": "Brubaker Box covers 1 configuration with in-game availability spanning 1972–1972. Individual variants retain their own years, power, speed, weight and capacity.",
+  "tags": [
+    "2"
+  ],
+  "gears": 4,
+  "rpm": 20,
+  "cylinders": 4,
+  "vehicles": {
+    "brubaker_box": {
+      "name": "Brubaker Box",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$NAME_STR \"Brubaker Box\"",
+        "$DESCRIPTION_STR \"1584 cc VW flat-four, 44 kW, four-speed manual. Fibreglass sports van.\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 120",
+        "$MOVEMENT_POWER_KW 44",
+        "$MOVEMENT_EMPTY_WEIGHT 0.910",
+        "$RESOURCE_CAPACITY 3",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 1972 1972",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$COUNTRY_STR \"USA\"",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 1,
+      "speed": 120,
+      "siren": false,
+      "paint": [
+        0
+      ],
+      "gears": [
+        17.962,
+        46.427,
+        80.912,
+        120.0
+      ]
+    }
+  },
+  "paints": {
+    "0": {
+      "rgb": "b65528",
+      "service": 0,
+      "seams": [
+        0.302,
+        0.681
+      ]
+    }
+  }
+}
