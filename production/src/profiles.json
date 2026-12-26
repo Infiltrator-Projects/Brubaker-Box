@@ -1,0 +1,33 @@
+{
+  "kind": "car",
+  "map": {
+    "brubaker_box": "box"
+  },
+  "profiles": {
+    "box": {
+      "side": [
+        99,
+        81,
+        43,
+        86,
+        72,
+        60,
+        88,
+        46,
+        102,
+        42,
+        178,
+        45,
+        188,
+        48,
+        201,
+        67,
+        202,
+        82
+      ],
+      "references": [
+        "https://www.auto-swiat.pl/klasyki/brubaker-box-pierwszy-van-bazowal-na-garbusie/lxlryyl"
+      ]
+    }
+  }
+}

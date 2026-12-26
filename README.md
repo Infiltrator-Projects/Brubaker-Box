@@ -14,8 +14,8 @@ Getting the chassis proved harder than designing the body. Unable to secure bare
 
 ## Installation
 
-1. [Download 900000072.zip](https://github.com/Infiltrator-Projects/Brubaker-Box/raw/refs/heads/main/production/900000072.zip).
-2. Extract the ZIP into `SovietRepublic/media_soviet/workshop_wip/`.
+1. [Download 900000072.tar.xz](https://github.com/Infiltrator-Projects/Brubaker-Box/raw/refs/heads/main/production/900000072.tar.xz).
+2. Extract the archive into `SovietRepublic/media_soviet/workshop_wip/`.
 3. Check that the file is at `workshop_wip/900000072/workshopconfig.ini`.
 
 ## Vehicles
